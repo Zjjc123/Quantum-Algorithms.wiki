@@ -1,1 +1,0 @@
-Pictures from _A Course in Quantum Computing_ - Michael Locef

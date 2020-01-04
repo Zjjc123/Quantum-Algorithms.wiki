@@ -5,7 +5,7 @@ Two bits are entangled in bell state 00 and one bit is sent away
 
 ![1](https://i.imgur.com/RWwiFbS.png)
 
-By applying quantum gates to one qubit &rarr; the total bell state changes and message can be deciphered
+By applying quantum gates to one qubit &rarr; the total bell state changes and message can be encoded, transferred, and decoded.
 
 ![2](https://i.imgur.com/CdGQsDc.png)
 

@@ -3,21 +3,21 @@ Algorithm to send information with a 2-bit to 1-bit compression using Bell State
 ## Algorithm
 Two bits are entangled in bell state 00 and one bit is sent away
 
-![1](https://imgur.com/RWwiFbS)
+![1](https://i.imgur.com/RWwiFbS.png)
 
 By applying quantum gates to one qubit &rarr; the total bell state changes and message can be deciphered
 
-![2](https://imgur.com/CdGQsDc)
+![2](https://i.imgur.com/CdGQsDc.png)
 
 Quantum circuit
 
-![3](https://imgur.com/fF6pcb7)
+![3](https://i.imgur.com/fF6pcb7.png)
 
 Since 
-![4](https://imgur.com/EyaGDmr)
+![4](https://i.imgur.com/EyaGDmr.gif)
 
 The circuit could be simplified
 
-![5](https://imgur.com/GfSYewG)
+![5](https://i.imgur.com/GfSYewG.png)
 
 

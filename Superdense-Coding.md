@@ -1,22 +1,23 @@
-# Superdense Coding
 Algorithm to send information with a 2-bit to 1-bit compression using Bell States
 
 ## Algorithm
 Two bits are entangled in bell state 00 and one bit is sent away
-![](https://imgur.com/undefined)
+
+![1](https://imgur.com/RWwiFbS)
 
 By applying quantum gates to one qubit &rarr; the total bell state changes and message can be deciphered
-![](https://imgur.com/K0OBufk)
+
+![2](https://imgur.com/CdGQsDc)
 
 Quantum circuit
-![](https://imgur.com/K0OBufk)
 
-Since ![](https://imgur.com/33Y14xy)
+![3](https://imgur.com/fF6pcb7)
+
+Since 
+![4](https://imgur.com/EyaGDmr)
 
 The circuit could be simplified
-![](https://imgur.com/RIVtIDI)
 
-Note:
-Transformation Table 
-![](https://imgur.com/Lvzpe1r)
+![5](https://imgur.com/GfSYewG)
+
 

@@ -5,7 +5,7 @@ Teleportation is needed because transporting qubit isn't always a viable option 
 The algorithm works by A entangling two qubits at the beginning and send them to B. A then tangles the qubit that it wants to send with the qubit it has. Then two classical messages are sent to B and the qubit is recovered. 
 
 Starting with
-![](https://i.imgur.com/aG1Q5cC.png)
+![](https://i.imgur.com/nXIWw0I.png)
 
 The current algebraic tripartite state (tensor product of a qubit and the bell state 00)
 ![](https://i.imgur.com/cKQsnnz.png)
